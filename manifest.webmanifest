@@ -1,0 +1,9 @@
+{
+  "name": "JUNOVA Habit Tracker",
+  "short_name": "JUNOVA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090f0e",
+  "theme_color": "#0b1110",
+  "description": "A personal daily habit and reflection tracker."
+}
